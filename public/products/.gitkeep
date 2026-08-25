@@ -5,7 +5,7 @@
 #   products/
 #     smartlandlords.png
 #     onthefarmtoday.png
-#     transit-haven.png
+#     hodi.png
 #
 # To use product images, update src/data/site.ts:
 #   visual: { type: "image", src: "/products/smartlandlords.png", alt: "..." }

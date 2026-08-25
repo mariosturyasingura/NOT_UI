@@ -109,19 +109,19 @@ export const products: Product[] = [
     },
   },
   {
-    id: "transit-haven",
-    name: "Transit Haven",
-    tagline: "From bar to hotel, one platform.",
+    id: "hodi",
+    name: "Hodi",
+    tagline: "Come in.",
     summary:
-      "A bar management solution evolving into a full hotel management platform — handling inventory, orders, staff, and guest operations with the precision hospitality demands.",
-    url: "https://test.thetransithaven.com",
-    status: "beta",
+      "Hospitality operations for hotels, lodges, bars, and mixed properties — front desk, POS, kitchen, housekeeping, and finances, in one place.",
+    url: "https://sayhodi.com",
+    status: "live",
     category: "Hospitality",
     visual: {
       type: "image",
-      src: "/products/transit-haven.png",
-      alt: "Transit Haven logo",
-      accent: "TH",
+      src: "/products/hodi.png",
+      alt: "Hodi logo",
+      accent: "HO",
     },
   },
 ];

@@ -27,7 +27,7 @@ export const metadata: Metadata = {
     "Uganda software",
     "SmartLandlords",
     "onTheFarmToday",
-    "Transit Haven",
+    "Hodi",
     "property management",
     "farm management",
     "hotel management",
