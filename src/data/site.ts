@@ -55,7 +55,7 @@ export const company: CompanyInfo = {
     "We believe every industry deserves tools built for how it actually works — not borrowed from somewhere else.",
   location: "Uganda",
   contact: {
-    email: "neworigintech.ug@gmail.com",
+    email: "admin@neworigin.tech",
   },
   logo: {
     src: "/logo.png",
